@@ -1,0 +1,12 @@
+{
+    "selected_model": "TF-IDF + LogReg",
+    "dataset": "Stanford IMDB Movie Reviews",
+    "task": "Binary Sentiment Classification",
+    "classes": {
+        "0": "Negative",
+        "1": "Positive"
+    },
+    "threshold": 0.5,
+    "preprocessing": "clean_text function defined in notebook",
+    "vectorizer": "TF-IDF with unigrams and bigrams"
+}

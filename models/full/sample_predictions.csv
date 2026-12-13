@@ -1,0 +1,5 @@
+review,predicted_sentiment,positive_probability,confidence
+This movie was absolutely wonderful. The acting and story were amazing.,Positive,0.9272,0.9272
+The film was boring and disappointing. I wasted my time watching it.,Negative,0.0016,0.9984
+I loved the performances and the beautiful cinematography.,Positive,0.9967,0.9967
+Terrible movie with a weak story and poor acting.,Negative,0.001,0.999

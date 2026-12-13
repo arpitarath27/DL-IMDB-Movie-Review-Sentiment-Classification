@@ -1,0 +1,6 @@
+{
+  "selected_model": "TF-IDF + LogReg",
+  "selection_basis": "validation accuracy, tie-break validation F1",
+  "run_tag": "full",
+  "test_set_used": false
+}
